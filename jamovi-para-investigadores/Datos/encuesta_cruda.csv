@@ -1,0 +1,37 @@
+id_texto,edad,genero,satisfaccion,fecha_registro,consentimiento,comentario
+R001,26,F,,2026-01-05 08:00:00,"Si, doy mi consentimiento",Buen ambiente
+R002,,M,,2026-01-06 09:15:00,"Si, doy mi consentimiento",
+R003,18,F,Mucho,2026-01-11 16:37:00,"Si, doy mi consentimiento",
+R004,17,femenino,Nada,2026-01-28 11:35:00,"Si, doy mi consentimiento",
+R005,19,Masculino,,2026-01-12 16:03:00,"Si, doy mi consentimiento",Falta comunicacion
+R006,37,masculino,Bastante,2026-01-21 11:15:00,"Si, doy mi consentimiento",Todo bien
+R007,40,masculino,Bastante,2026-01-19 16:04:00,"Si, doy mi consentimiento",Falta comunicacion
+R008,21,femenino,Nada,2026-01-27 16:50:00,"Si, doy mi consentimiento",Buen ambiente
+R009,26,masculino,,2026-01-12 11:30:00,"Si, doy mi consentimiento",
+R010,17,femenino,Bastante,2026-01-21 07:29:00,"Si, doy mi consentimiento",
+R011,19,Femenino,Poco,2026-01-22 13:58:00,"Si, doy mi consentimiento",
+R012,21,m,Mucho,2026-01-18 18:26:00,"Si, doy mi consentimiento",Todo bien
+R013,44,F,Poco,2026-01-17 07:31:00,"Si, doy mi consentimiento",
+R014,24,Femenino,Algo,2026-01-14 18:54:00,"Si, doy mi consentimiento",
+R015,36,femenino,Bastante,2026-01-13 14:40:00,"Si, doy mi consentimiento",
+R016,18,F,Nada,2026-01-13 07:36:00,"Si, doy mi consentimiento",
+R017,27,f,Poco,2026-01-18 12:38:00,"Si, doy mi consentimiento",
+R018,19,masculino,Algo,2026-01-12 09:06:00,"Si, doy mi consentimiento",Todo bien
+R019,24,M,Mucho,2026-01-21 09:44:00,"Si, doy mi consentimiento",
+R020,40,M,Algo,2026-01-26 12:58:00,"Si, doy mi consentimiento",Mucho ruido
+R021,23,Masculino,Mucho,2026-01-16 19:15:00,"Si, doy mi consentimiento",Todo bien
+R022,41 anios,Masculino,Nada,2026-01-18 14:16:00,"Si, doy mi consentimiento",
+R023,27,Masculino,Algo,2026-01-12 10:06:00,"Si, doy mi consentimiento",
+R024,26 anios,M,Algo,2026-01-12 17:07:00,"Si, doy mi consentimiento",Mucho ruido
+R025,38,f,Algo,2026-01-12 19:46:00,"Si, doy mi consentimiento",Falta comunicacion
+R026,39,m,Nada,2026-01-14 16:57:00,"Si, doy mi consentimiento",Todo bien
+R027,20,masculino,Algo,2026-01-14 15:35:00,"Si, doy mi consentimiento",
+R028,41,m,Poco,2026-01-16 07:16:00,"Si, doy mi consentimiento",
+R029,23,femenino,Nada,2026-01-21 14:42:00,"Si, doy mi consentimiento",
+R030,29,m,Mucho,2026-01-26 07:55:00,"Si, doy mi consentimiento",
+R031,,m,Mucho,2026-01-13 15:03:00,"Si, doy mi consentimiento",
+R032,32,M,Nada,2026-01-17 10:17:00,No doy mi consentimiento para participar en esta encuesta,
+R033,32,F,Mucho,2026-01-26 16:32:00,"Si, doy mi consentimiento",Buen ambiente
+R034,30,m,Algo,2026-01-27 10:53:00,"Si, doy mi consentimiento",Falta comunicacion
+R035,19,f,Poco,2026-01-19 19:07:00,"Si, doy mi consentimiento",
+R011,19,Femenino,Poco,2026-01-22 13:58:00,"Si, doy mi consentimiento",
